@@ -1,0 +1,27 @@
+# === Node.js / React (webview) ===
+webview/node_modules/
+webview/dist/
+webview/assets.zip
+npm-debug.log*
+
+# === JUCE / Visual Studio ビルド生成物 ===
+.vs/
+Builds/VisualStudio*/x64/
+Builds/VisualStudio*/Win32/
+Builds/VisualStudio*/.vs/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+*.vst3
+
+# === CMake使用時のビルドディレクトリ ===
+build/
+cmake-build-*/
+
+# === OS / エディタ ===
+.DS_Store
+Thumbs.db
